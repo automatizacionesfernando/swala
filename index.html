@@ -1,0 +1,1905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SWALA — Venezia 42 Catamaran Charter | San Blas Islands Panama</title>
+  <meta name="description" content="Charter SWALA, a Venezia 42 catamaran in San Blas. 3 cabins, up to 8 guests, private chef, all meals included. Private &amp; shared trips from $250/person/night.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:     #0D1F2D;
+      --navy-mid: #1A3448;
+      --teal:     #1B7A6E;
+      --teal-lt:  #2AA897;
+      --sand:     #F5F0E8;
+      --sand-mid: #E8E0D0;
+      --cream:    #FDFBF7;
+      --ink:      #1C1C1A;
+      --muted:    #6B6660;
+      --rule:     rgba(13,31,45,0.12);
+      --orange:   #E8652A;
+      --orange-h: #D4521F;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-spring: cubic-bezier(0.34, 1.46, 0.64, 1);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      font-weight: 400;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 300;
+      line-height: 1.15;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 5vw;
+    }
+
+    .eyebrow {
+      font-family: 'DM Sans', sans-serif;
+      font-size: calc(0.65rem + 3px);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--teal);
+      display: block;
+      margin-bottom: 0.75rem;
+      font-weight: 500;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.875rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.85rem 2rem;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s;
+      border-radius: 1px;
+      text-align: center;
+    }
+    .btn-primary:hover { background: var(--orange-h); }
+
+    /* SCROLL ANIMATIONS */
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    [data-animate].visible { opacity: 1; transform: translateY(0); }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .7s var(--ease-out), transform .7s var(--ease-out);
+    }
+    .reveal.in { opacity: 1; transform: none; }
+    .d1 { transition-delay: .10s; }
+    .d2 { transition-delay: .20s; }
+    .d3 { transition-delay: .32s; }
+    .d4 { transition-delay: .46s; }
+    .d5 { transition-delay: .60s; }
+
+    /* ── NAVBAR ── */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--cream);
+      border-bottom: 1px solid var(--rule);
+      padding: 0 2rem;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-shrink: 0;
+    }
+    .nav-brand img { height: 42px; width: auto; }
+    .nav-brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+    .nav-brand-text .line1 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--teal);
+    }
+    .nav-brand-text .line2 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.68rem;
+      font-weight: 400;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--teal);
+      opacity: 0.75;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.6rem;
+      list-style: none;
+      flex: 1;
+      justify-content: center;
+    }
+    .nav-links a {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--teal); }
+
+    .nav-right { display: flex; align-items: center; gap: 1rem; flex-shrink: 0; }
+
+    .nav-cta {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: var(--orange);
+      color: #fff;
+      padding: 0.5rem 1.1rem;
+      border-radius: 1px;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: var(--orange-h); }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 4px;
+    }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--ink); transition: all 0.3s; }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--cream);
+      z-index: 200;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu-close {
+      position: absolute;
+      top: 1.5rem;
+      right: 1.5rem;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--ink);
+    }
+    .mobile-menu nav { display: flex; flex-direction: column; align-items: center; gap: 1.75rem; }
+    .mobile-menu nav a {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      font-weight: 300;
+      color: var(--ink);
+    }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 72vh;
+      background: #FFFFFF;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1fr 3fr 1fr;
+      align-items: stretch;
+      gap: 0;
+      width: 100%;
+      position: relative;
+      z-index: 2;
+      flex: 1;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: none; }
+    }
+
+    /* Col 1: Left */
+    .hero-col--left {
+      padding: 3rem 2rem 3rem 2.5rem;
+      text-align: left;
+      align-self: center;
+      animation: fadeUp .9s var(--ease-out) .3s both;
+      background: #FFFFFF;
+    }
+    .vessel-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(3rem, 5vw, 6rem);
+      font-weight: 300;
+      line-height: .9;
+      letter-spacing: .08em;
+      color: var(--navy);
+      margin-bottom: .65rem;
+    }
+    .vessel-subtitle {
+      font-size: .68rem;
+      font-weight: 400;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+    .hero-specs {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: .55rem;
+    }
+    .hero-specs li {
+      font-size: .62rem;
+      font-weight: 500;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--teal-lt);
+    }
+    .hero-specs li::before {
+      content: '— ';
+      opacity: .5;
+    }
+
+    /* Col 2: Center image */
+    .hero-col--center {
+      height: 72vh;
+      min-height: 400px;
+      width: 100%;
+      overflow: hidden;
+      animation: fadeUp .9s var(--ease-out) .5s both;
+    }
+    .hero-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 60%;
+    }
+
+    /* Col 3: Right */
+    .hero-col--right {
+      padding: 3rem 2.5rem 3rem 2rem;
+      text-align: left;
+      align-self: center;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      animation: fadeUp .9s var(--ease-out) .7s both;
+      background: #FFFFFF;
+    }
+    .hero-deco-line {
+      width: 100%;
+      height: 1px;
+      background: var(--rule);
+    }
+    .hero-desc {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 17px;
+      font-weight: 300;
+      line-height: 1.82;
+      color: var(--ink);
+    }
+
+    /* Wave divider */
+    .hero-wave {
+      position: absolute;
+      bottom: -1px;
+      left: 0; right: 0;
+      z-index: 3;
+      line-height: 0;
+    }
+
+    /* ── BENTO SECTION — 3 columns ── */
+    .bento-section {
+      background: var(--cream);
+      padding: 5rem 0;
+      position: relative;
+    }
+
+    .bento-section .container {
+      max-width: none;
+      padding: 0;
+      width: 100%;
+    }
+
+    .bento-layout {
+      display: grid;
+      grid-template-columns: 1fr 2.2fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    /* LEFT COL — Pricing */
+    .pricing-col {
+      padding: 0 2rem;
+    }
+
+    .pricing-col h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: calc(clamp(1.8rem, 3vw, 2.4rem) + 3px);
+      font-weight: 300;
+      color: var(--ink);
+      margin-bottom: 1.5rem;
+      line-height: 1.1;
+    }
+
+    .pricing-group-label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: calc(0.62rem + 3px);
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .pricing-table {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      border: 1px solid rgba(13,31,45,0.1);
+      margin-bottom: 1.25rem;
+    }
+
+    .pricing-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.65rem 1rem;
+      border-bottom: 1px solid rgba(13,31,45,0.07);
+      gap: 0.5rem;
+    }
+    .pricing-row:last-child { border-bottom: none; }
+    .pricing-row:nth-child(even) { background: var(--sand); }
+
+    .pricing-guests {
+      font-family: 'DM Sans', sans-serif;
+      font-size: calc(0.78rem + 3px);
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+    .pricing-night {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: calc(1.1rem + 3px);
+      font-weight: 300;
+      color: var(--teal);
+      flex-shrink: 0;
+    }
+    .pricing-pp {
+      font-family: 'DM Sans', sans-serif;
+      font-size: calc(0.7rem + 3px);
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .pricing-separator {
+      height: 1px;
+      background: var(--rule);
+      margin: 1.5rem 0;
+    }
+
+    .shared-pricing {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      border: 1px solid rgba(13,31,45,0.1);
+      margin-bottom: 1.5rem;
+    }
+
+    .pricing-cta {
+      margin-top: 1.5rem;
+    }
+    .pricing-cta .btn-primary {
+      width: 100%;
+      display: block;
+    }
+
+    /* CENTER COL — Bento Grid */
+    .bento-center {}
+
+    .bento-center h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: calc(clamp(1.8rem, 3vw, 2.4rem) + 3px);
+      font-weight: 300;
+      color: var(--ink);
+      margin-bottom: 1.5rem;
+      line-height: 1.1;
+    }
+    .bento-center h2 em { font-style: italic; color: var(--teal); }
+
+    .bento-hint {
+      font-size: calc(0.72rem + 3px);
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      margin-bottom: 1.25rem;
+    }
+
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr 1fr;
+      grid-template-rows: 300px 300px;
+      gap: 1rem;
+    }
+
+    .bento-card {
+      position: relative;
+      border-radius: 1.25rem;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform .45s var(--ease-out), box-shadow .45s var(--ease-out);
+      background: var(--sand);
+      border: 1px solid var(--rule);
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .bento-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 28px 56px rgba(0,0,0,.18), 0 0 0 1px rgba(27,122,110,.1);
+    }
+    .bento-card:active { transform: translateY(-2px); }
+
+    .bento-card--main { grid-row: 1 / 3; }
+
+    .card-img-full {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform .65s var(--ease-out);
+    }
+    .bento-card:hover .card-img-full { transform: scale(1.04); }
+
+    /* circle-wrap styles removed — all cards use full-bleed images */
+
+    .fp-img-wrap {
+      position: absolute;
+      inset: 0;
+      background: var(--sand);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1;
+    }
+    .fp-img-wrap img {
+      height: 100%;
+      width: auto;
+      max-width: none;
+      object-fit: contain;
+      object-position: center;
+      padding: 1rem;
+      box-sizing: border-box;
+      transform: rotate(270deg);
+      transform-origin: center;
+    }
+
+    .card-label {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      padding: 1.25rem 1.5rem;
+      background: linear-gradient(to top, rgba(13,31,45,.75) 0%, transparent 100%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      z-index: 2;
+    }
+    .bento-card--main .card-label { padding: 2rem; }
+    .card-label-text {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: calc(1.05rem + 3px);
+      font-weight: 400;
+      color: rgba(255,255,255,.9);
+      letter-spacing: .02em;
+    }
+    .bento-card--main .card-label-text { font-size: calc(1.4rem + 3px); }
+    .card-label-sub {
+      font-size: calc(0.62rem + 3px);
+      font-weight: 400;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: rgba(200,240,240,.75);
+      margin-top: .2rem;
+    }
+    .card-open-hint {
+      width: 2rem; height: 2rem;
+      border-radius: 50%;
+      background: rgba(255,255,255,.1);
+      border: 1px solid rgba(255,255,255,.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background .3s, transform .35s var(--ease-spring);
+    }
+    .bento-card:hover .card-open-hint {
+      background: var(--teal);
+      transform: scale(1.15);
+    }
+
+    /* RIGHT COL — Included */
+    .included-col {
+      padding: 0 2rem;
+    }
+
+    .included-col h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: calc(clamp(1.7rem, 2.5vw, 2.2rem) + 3px);
+      font-weight: 300;
+      color: var(--ink);
+      margin-bottom: 1.5rem;
+      line-height: 1.1;
+    }
+
+    .included-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-bottom: 1.75rem;
+    }
+    .included-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      font-size: calc(0.82rem + 3px);
+      line-height: 1.5;
+      color: var(--ink);
+    }
+    .check-icon {
+      flex-shrink: 0;
+      width: 14px;
+      height: 14px;
+      margin-top: 2px;
+      color: var(--teal);
+      font-style: normal;
+    }
+
+    .not-included-list li {
+      color: var(--muted);
+    }
+    .x-icon {
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: #b0a8a2;
+      font-style: normal;
+    }
+
+    .included-separator {
+      height: 1px;
+      background: var(--rule);
+      margin: 1.25rem 0;
+    }
+
+    .included-subtitle {
+      font-family: 'DM Sans', sans-serif;
+      font-size: calc(0.62rem + 3px);
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+
+    /* ── SPECS STRIP ── */
+    .specs-strip {
+      background: var(--sand);
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      padding: 2.75rem 5vw;
+    }
+    .specs-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+    }
+    .spec-item {
+      flex: 1;
+      text-align: center;
+      padding: 1rem 1.5rem;
+      border-right: 1px solid var(--rule);
+    }
+    .spec-item:last-child { border-right: none; }
+    .spec-value {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2.2rem;
+      font-weight: 300;
+      color: var(--ink);
+      line-height: 1;
+      margin-bottom: .35rem;
+      letter-spacing: .02em;
+    }
+    .spec-value sup {
+      font-size: 1.1rem;
+      font-weight: 300;
+      vertical-align: super;
+      opacity: .6;
+    }
+    .spec-label {
+      font-size: .62rem;
+      font-weight: 500;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--teal);
+    }
+
+    /* ── REVIEWS ── */
+    .reviews-section {
+      background: var(--navy);
+      padding: 5rem 0 4.5rem;
+      border-top: none;
+    }
+
+    .reviews-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .reviews-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      font-weight: 300;
+      color: #fff;
+      margin-bottom: .5rem;
+    }
+    .reviews-subtitle {
+      font-size: .8rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--teal-lt);
+      font-weight: 500;
+    }
+
+    .reviews-viewport { overflow: hidden; position: relative; }
+    .reviews-track {
+      display: flex;
+      gap: 1.25rem;
+      transition: transform .55s cubic-bezier(0.4, 0, 0.2, 1);
+      will-change: transform;
+    }
+
+    .review-card {
+      flex: 0 0 calc((100% - 2.5rem) / 3);
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 1.1rem;
+      padding: 2rem 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .review-stars {
+      font-size: 1rem;
+      letter-spacing: .1em;
+      color: #F4B942;
+      line-height: 1;
+    }
+    .review-text {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 15px;
+      font-weight: 300;
+      font-style: italic;
+      line-height: 1.78;
+      color: rgba(255,255,255,.85);
+      flex: 1;
+    }
+    .review-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .75rem;
+      margin-top: .25rem;
+    }
+    .review-name {
+      font-family: 'DM Sans', sans-serif;
+      font-size: .75rem;
+      font-weight: 500;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: #F5F0E8;
+    }
+    .review-google {
+      flex-shrink: 0;
+      width: 18px;
+      height: 18px;
+      opacity: .5;
+    }
+
+    .reviews-dots {
+      display: flex;
+      justify-content: center;
+      gap: .5rem;
+      margin-top: 2rem;
+    }
+    .reviews-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.22);
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      transition: background .3s, transform .3s;
+    }
+    .reviews-dot.active {
+      background: #F5F0E8;
+      transform: scale(1.35);
+    }
+
+    @media (max-width: 768px) {
+      .review-card { flex: 0 0 calc(100% - 3rem); }
+    }
+
+    /* ── MODAL ── */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      background: rgba(13,31,45,.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .35s var(--ease-out);
+    }
+    .modal-backdrop.open {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .modal-box {
+      background: var(--cream);
+      border: 1px solid var(--rule);
+      box-shadow: 8px 8px 0 var(--navy);
+      overflow: hidden;
+      max-width: 840px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      transform: scale(.9) translateY(20px);
+      transition: transform .45s var(--ease-spring);
+      position: relative;
+    }
+    .modal-backdrop.open .modal-box {
+      transform: scale(1) translateY(0);
+    }
+
+    .modal-visual {
+      position: relative;
+      min-height: 320px;
+      background: var(--sand);
+    }
+    .modal-visual-bg {
+      position: absolute;
+      inset: 0;
+    }
+    .modal-visual-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%; height: 100%;
+      padding: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-visual-label {
+      position: absolute;
+      bottom: 1.25rem;
+      left: 0; right: 0;
+      text-align: center;
+      font-size: .6rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .modal-content {
+      padding: 2.5rem 2.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .modal-tag {
+      font-size: .62rem;
+      font-weight: 500;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: .75rem;
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+    }
+    .modal-tag::before {
+      content: '';
+      display: block;
+      width: 1.25rem; height: 1px;
+      background: var(--teal);
+    }
+    .modal-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(1.6rem, 3vw, 2.25rem);
+      font-weight: 300;
+      line-height: 1.1;
+      color: var(--ink);
+      margin-bottom: 1.25rem;
+      white-space: pre-line;
+    }
+    .modal-body {
+      font-size: .88rem;
+      line-height: 1.85;
+      color: var(--muted);
+      flex: 1;
+    }
+    .modal-close {
+      position: absolute;
+      top: 1.25rem;
+      right: 1.25rem;
+      width: 2.25rem; height: 2.25rem;
+      background: var(--sand);
+      border: 1px solid var(--rule);
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background .25s;
+      z-index: 10;
+    }
+    .modal-close:hover { background: var(--sand-mid); }
+
+    /* ── FOOTER ── */
+    .footer {
+      background: var(--cream);
+      padding: 4rem 5vw 0;
+      border-top: 1px solid var(--rule);
+    }
+    .footer-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 4rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    /* Footer left */
+    .footer-left {}
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 1rem;
+    }
+    .footer-brand img {
+      height: 36px;
+      width: auto;
+      opacity: .85;
+    }
+    .footer-brand-text .line1 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+    .footer-brand-text .line2 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .footer-tagline {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1rem;
+      font-weight: 300;
+      font-style: italic;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      line-height: 1.5;
+    }
+    .footer-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .footer-nav a {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--navy);
+      transition: color 0.2s;
+    }
+    .footer-nav a:hover { color: var(--teal); }
+    .footer-contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .footer-contact-info a {
+      font-size: 0.82rem;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+    .footer-contact-info a:hover { color: var(--teal); }
+
+    /* Footer right — contact form */
+    .footer-right {}
+    .footer-form-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.6rem;
+      font-weight: 300;
+      color: var(--navy);
+      margin-bottom: .35rem;
+    }
+    .footer-form-sub {
+      font-size: .78rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      letter-spacing: .04em;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+    .form-group label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      background: #fff;
+      border: 1px solid var(--rule);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.88rem;
+      padding: 0.7rem 0.875rem;
+      outline: none;
+      transition: border-color 0.2s, background 0.2s;
+      border-radius: 0;
+      width: 100%;
+    }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder { color: var(--muted); opacity: .6; }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--teal);
+      background: #fff;
+    }
+    .form-group select option { background: #fff; color: var(--ink); }
+    .form-group textarea { resize: vertical; }
+
+    .footer-bottom {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 1.25rem 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .footer-copy {
+      font-size: .72rem;
+      color: var(--muted);
+      letter-spacing: .04em;
+    }
+
+    /* ── WHATSAPP ── */
+    .wa-btn {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: #25D366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      box-shadow: 0 4px 16px rgba(0,0,0,.25);
+      transition: transform 0.2s var(--ease-spring), box-shadow 0.2s;
+    }
+    .wa-btn:hover {
+      transform: scale(1.08);
+      box-shadow: 0 6px 24px rgba(0,0,0,.3);
+    }
+    .wa-btn svg { display: block; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1024px) {
+      .bento-layout { grid-template-columns: 1fr 1.8fr 1fr; gap: 2rem; }
+    }
+
+    @media (max-width: 900px) {
+      .bento-layout { grid-template-columns: 1fr; gap: 3rem; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .nav-right .nav-cta { display: none; }
+      .bento-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 260px 260px 260px;
+      }
+      .bento-card--main { grid-row: auto; grid-column: 1 / 3; }
+      .footer-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .hero-content { grid-template-columns: 1fr; }
+      .hero-col--center { order: -1; height: 55vw; }
+      .hero-col--left { order: 0; padding: 2rem 1.5rem; }
+      .hero-col--right { order: 1; padding: 0 1.5rem 2.5rem; }
+      .hero-col--right .hero-deco-line { display: none; }
+      .bento-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+      }
+      .bento-card { min-height: 220px; }
+      .bento-card--main { min-height: 320px; }
+      .specs-inner { flex-wrap: wrap; }
+      .spec-item { flex: none; width: 50%; border-right: none; border-bottom: 1px solid var(--rule); }
+      .spec-item:nth-child(odd) { border-right: 1px solid var(--rule); }
+      .modal-box { grid-template-columns: 1fr; }
+      .modal-visual { min-height: 200px; }
+      .container { padding: 0 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR
+============================================================ -->
+<header class="navbar">
+  <a href="/" class="nav-brand" aria-label="We Sail San Blas — Home">
+    <img src="Logo.avif" alt="We Sail San Blas logo" height="42">
+    <div class="nav-brand-text">
+      <span class="line1">We Sail</span>
+      <span class="line2">San Blas</span>
+    </div>
+  </a>
+
+  <ul class="nav-links" role="navigation" aria-label="Main navigation">
+    <li><a href="/">Home</a></li>
+    <li><a href="/catamaran">Catamaran</a></li>
+    <li><a href="/sailboat">Sailboat</a></li>
+    <li><a href="/private">Private</a></li>
+    <li><a href="/shared">Shared</a></li>
+    <li><a href="/all-inclusive">All-Inclusive</a></li>
+    <li><a href="/transport">Transport</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <a href="mailto:wesailsanblas@gmail.com" class="nav-cta">Book Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation">
+  <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">✕</button>
+  <nav aria-label="Mobile navigation">
+    <a href="/">Home</a>
+    <a href="/catamaran">Catamaran</a>
+    <a href="/sailboat">Sailboat</a>
+    <a href="/private">Private</a>
+    <a href="/shared">Shared</a>
+    <a href="/all-inclusive">All-Inclusive</a>
+    <a href="/transport">Transport</a>
+  </nav>
+  <a href="mailto:wesailsanblas@gmail.com" class="btn-primary" style="margin-top:1rem;">Book Now</a>
+</div>
+
+
+<!-- ============================================================
+     HERO — 3-column layout
+============================================================ -->
+<section class="hero" aria-label="SWALA vessel hero">
+  <div class="hero-content">
+
+    <!-- Col 1: vessel name + specs -->
+    <div class="hero-col--left">
+      <h1 class="vessel-name">SWALA</h1>
+      <p class="vessel-subtitle">Venezia 42 · San Blas Islands · Panama</p>
+      <ul class="hero-specs">
+        <li>42 FT</li>
+        <li>8 Guests</li>
+        <li>3 Cabins</li>
+        <li>2 Bathrooms</li>
+      </ul>
+    </div>
+
+    <!-- Col 2: hero image -->
+    <div class="hero-col--center">
+      <img class="hero-img" src="hero.jpeg" alt="SWALA Venezia 42 catamaran sailing the San Blas Islands, Panama" loading="eager">
+    </div>
+
+    <!-- Col 3: description -->
+    <div class="hero-col--right">
+      <div class="hero-deco-line" aria-hidden="true"></div>
+      <p class="hero-desc">Swala is a Venezia 42 Fountaine Pajot catamaran accommodating up to eight guests in three cabins: two triple cabins, each with one double and one single bed, and one double cabin. She has two bathrooms and is equipped with Starlink internet, kayaks, paddleboards, snorkeling gear, floaters, and fishing equipment. Swala offers a warm, welcoming, and easygoing atmosphere — a feeling of being at home with a friendly crew and a light social vibe.</p>
+    </div>
+
+  </div>
+
+  <!-- Wave divider to cream -->
+  <div class="hero-wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 56" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="display:block;width:100%;height:56px;">
+      <path d="M0 56 L0 28 Q180 0 360 22 Q540 44 720 20 Q900 -4 1080 22 Q1260 48 1440 24 L1440 56 Z" fill="#FDFBF7"/>
+      <!-- wave sits on white hero, fills into cream bento section -->
+    </svg>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     BENTO SECTION — Pricing | Grid | Included
+============================================================ -->
+<section class="bento-section" aria-labelledby="bento-section-title">
+  <div class="container">
+    <div class="bento-layout">
+
+      <!-- LEFT: Pricing -->
+      <div class="pricing-col reveal d1">
+        <span class="eyebrow">Charter Rates</span>
+        <h2>Pricing</h2>
+
+        <p class="pricing-group-label">Private Charter — per night</p>
+        <div class="pricing-table" role="table" aria-label="Private charter rates">
+          <div class="pricing-row" role="row">
+            <span class="pricing-guests" role="cell">2 guests</span>
+            <span class="pricing-night" role="cell">$950</span>
+            <span class="pricing-pp" role="cell">$475<br>per person</span>
+          </div>
+          <div class="pricing-row" role="row">
+            <span class="pricing-guests" role="cell">3 guests</span>
+            <span class="pricing-night" role="cell">$1,125</span>
+            <span class="pricing-pp" role="cell">$375<br>per person</span>
+          </div>
+          <div class="pricing-row" role="row">
+            <span class="pricing-guests" role="cell">4 guests</span>
+            <span class="pricing-night" role="cell">$1,300</span>
+            <span class="pricing-pp" role="cell">$325<br>per person</span>
+          </div>
+          <div class="pricing-row" role="row">
+            <span class="pricing-guests" role="cell">5 guests</span>
+            <span class="pricing-night" role="cell">$1,475</span>
+            <span class="pricing-pp" role="cell">$295<br>per person</span>
+          </div>
+          <div class="pricing-row" role="row">
+            <span class="pricing-guests" role="cell">6 guests</span>
+            <span class="pricing-night" role="cell">$1,650</span>
+            <span class="pricing-pp" role="cell">$275<br>per person</span>
+          </div>
+          <div class="pricing-row" role="row">
+            <span class="pricing-guests" role="cell">7 guests</span>
+            <span class="pricing-night" role="cell">$1,825</span>
+            <span class="pricing-pp" role="cell">$260<br>per person</span>
+          </div>
+          <div class="pricing-row" role="row">
+            <span class="pricing-guests" role="cell">8 guests</span>
+            <span class="pricing-night" role="cell">$2,000</span>
+            <span class="pricing-pp" role="cell">$250<br>per person</span>
+          </div>
+        </div>
+
+        <div class="pricing-separator" aria-hidden="true"></div>
+
+        <p class="pricing-group-label">Shared Charter</p>
+        <div class="shared-pricing" role="table" aria-label="Shared charter rates">
+          <div class="pricing-row" role="row">
+            <span class="pricing-guests" role="cell">2 in cabin</span>
+            <span class="pricing-night" role="cell">$270</span>
+            <span class="pricing-pp" role="cell">per person<br>/ night</span>
+          </div>
+          <div class="pricing-row" role="row">
+            <span class="pricing-guests" role="cell">Solo</span>
+            <span class="pricing-night" role="cell">$350</span>
+            <span class="pricing-pp" role="cell">private cabin<br>/ night</span>
+          </div>
+        </div>
+
+        <div class="pricing-cta">
+          <a href="mailto:wesailsanblas@gmail.com" class="btn-primary">Request a Quote</a>
+        </div>
+      </div>
+
+      <!-- CENTER: Bento Grid -->
+      <div class="bento-center reveal d2">
+        <span class="eyebrow">Aboard Swala</span>
+        <h2 id="bento-section-title">Life on the <em>open water</em></h2>
+        <p class="bento-hint">Tap any card to explore</p>
+
+        <div class="bento-grid">
+
+          <!-- Card 1: Interior (main, spans 2 rows) -->
+          <div class="bento-card bento-card--main" data-card="interior" role="button" tabindex="0" aria-label="Open interior detail">
+            <img class="card-img-full" src="interior.jpg" alt="SWALA catamaran interior — salon and en-suite cabins" loading="lazy">
+            <div class="card-label">
+              <div>
+                <div class="card-label-text">Interior</div>
+                <div class="card-label-sub">3 EN-SUITE CABINS · AC · NATURAL LIGHT</div>
+              </div>
+              <div class="card-open-hint" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Crew -->
+          <div class="bento-card" data-card="crew" role="button" tabindex="0" aria-label="Open crew detail">
+            <img class="card-img-full" src="crew.jpg" alt="SWALA captain and private chef" loading="lazy">
+            <div class="card-label">
+              <div>
+                <div class="card-label-text">The Crew</div>
+                <div class="card-label-sub">Captain &amp; private chef</div>
+              </div>
+              <div class="card-open-hint" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Dining -->
+          <div class="bento-card" data-card="food" role="button" tabindex="0" aria-label="Open dining detail">
+            <img class="card-img-full" src="food.jpg" alt="Gourmet dining prepared by SWALA's private chef" loading="lazy">
+            <div class="card-label">
+              <div>
+                <div class="card-label-text">Dining</div>
+                <div class="card-label-sub">Chef-prepared · All meals</div>
+              </div>
+              <div class="card-open-hint" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: Activities -->
+          <div class="bento-card" data-card="activities" role="button" tabindex="0" aria-label="Open activities detail">
+            <img class="card-img-full" src="kayak.jpg" alt="Kayaking and water activities in San Blas" loading="lazy">
+            <div class="card-label">
+              <div>
+                <div class="card-label-text">Activities</div>
+                <div class="card-label-sub">Full water toy kit</div>
+              </div>
+              <div class="card-open-hint" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5: Deck Plan -->
+          <div class="bento-card" data-card="floorplan" role="button" tabindex="0" aria-label="Open deck plan detail">
+            <div class="fp-img-wrap">
+              <img src="layout.png" alt="Venezia 42 deck plan — 3 cabins, salon, cockpit" loading="lazy">
+            </div>
+            <div class="card-label">
+              <div>
+                <div class="card-label-text">Deck Plan</div>
+                <div class="card-label-sub">VENEZIA 42 · FULL LAYOUT</div>
+              </div>
+              <div class="card-open-hint" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /bento-grid -->
+      </div>
+
+      <!-- RIGHT: Included / Not Included -->
+      <div class="included-col reveal d3">
+        <span class="eyebrow">What's on Board</span>
+        <h2>Included &amp;<br>Not included</h2>
+
+        <p class="included-subtitle">Included</p>
+        <ul class="included-list">
+          <li><span class="check-icon" aria-hidden="true">✓</span> Highly trained crew</li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> Fuel</li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> All main meals (breakfast, lunch, snack, dinner)</li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> Desserts at dinner</li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> Non-alcoholic beverages (water, coffee, tea, juices, sodas)</li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> Alcoholic beverages — moderate (beer, wine, spirits)</li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> Adventure equipment (SUP, kayak, snorkel, hammock)</li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> Inter-island transfers</li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> Island entry fees</li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> Free WiFi (Starlink)</li>
+        </ul>
+
+        <div class="included-separator" aria-hidden="true"></div>
+
+        <p class="included-subtitle">Not included</p>
+        <ul class="included-list not-included-list">
+          <li><span class="x-icon" aria-hidden="true">✗</span> Transport Panama City → catamaran</li>
+          <li><span class="x-icon" aria-hidden="true">✗</span> Entrance fee Guna Yala Region</li>
+          <li><span class="x-icon" aria-hidden="true">✗</span> Port taxes</li>
+          <li><span class="x-icon" aria-hidden="true">✗</span> Air-conditioning</li>
+          <li><span class="x-icon" aria-hidden="true">✗</span> Tips (discretionary)</li>
+          <li><span class="x-icon" aria-hidden="true">✗</span> Extra expenses ashore</li>
+        </ul>
+      </div>
+
+    </div><!-- /bento-layout -->
+  </div><!-- /container -->
+</section>
+
+
+<!-- ============================================================
+     SPECS STRIP
+============================================================ -->
+<div class="specs-strip" aria-label="Vessel specifications">
+  <div class="specs-inner">
+
+    <div class="spec-item reveal d1">
+      <div class="spec-value">42<sup>ft</sup></div>
+      <div class="spec-label">Length Overall</div>
+    </div>
+
+    <div class="spec-item reveal d2">
+      <div class="spec-value">8</div>
+      <div class="spec-label">Max Guests</div>
+    </div>
+
+    <div class="spec-item reveal d3">
+      <div class="spec-value">3</div>
+      <div class="spec-label">Cabins</div>
+    </div>
+
+    <div class="spec-item reveal d4">
+      <div class="spec-value">2</div>
+      <div class="spec-label">Bathrooms</div>
+    </div>
+
+    <div class="spec-item reveal d5">
+      <div class="spec-value" style="font-size:1.4rem;letter-spacing:-.01em;">Starlink</div>
+      <div class="spec-label">WiFi at Sea</div>
+    </div>
+
+    <div class="spec-item reveal d5">
+      <div class="spec-value" style="font-size:1.4rem;letter-spacing:-.01em;">Chef</div>
+      <div class="spec-label">Private Chef</div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ============================================================
+     REVIEWS CAROUSEL
+============================================================ -->
+<section class="reviews-section" aria-label="Guest reviews">
+  <div class="container">
+
+    <div class="reviews-header reveal">
+      <h2 class="reviews-title">What our guests say</h2>
+      <p class="reviews-subtitle">★★★★★ &nbsp;5.0 · Google Reviews</p>
+    </div>
+
+    <div class="reviews-viewport" id="reviewsViewport">
+      <div class="reviews-track" id="reviewsTrack">
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"An absolutely magical experience. The crew was incredible, the food was outstanding, and the islands are paradise."</p>
+          <div class="review-footer">
+            <span class="review-name">Sarah M.</span>
+            <svg class="review-google" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Best vacation of our lives. Swala is a beautiful boat and the team made us feel completely at home."</p>
+          <div class="review-footer">
+            <span class="review-name">James K.</span>
+            <svg class="review-google" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"The snorkeling was world-class and the chef cooked the freshest seafood every day. Could not recommend more."</p>
+          <div class="review-footer">
+            <span class="review-name">Laura P.</span>
+            <svg class="review-google" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Everything was perfect — the boat, the crew, the food, the islands. We are already planning to come back."</p>
+          <div class="review-footer">
+            <span class="review-name">Marco R.</span>
+            <svg class="review-google" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"A truly unique experience. Felt like a luxury charter but with a warm, family atmosphere."</p>
+          <div class="review-footer">
+            <span class="review-name">Anna T.</span>
+            <svg class="review-google" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+        </div>
+
+      </div><!-- /reviews-track -->
+    </div><!-- /reviews-viewport -->
+
+    <div class="reviews-dots" id="reviewsDots" role="tablist" aria-label="Review navigation"></div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     FOOTER + CONTACT FORM
+============================================================ -->
+<footer class="footer">
+  <div class="footer-inner">
+
+    <!-- Left: Brand + nav -->
+    <div class="footer-left">
+      <div class="footer-brand">
+        <img src="Logo.avif" alt="We Sail San Blas" height="36">
+        <div class="footer-brand-text">
+          <span class="line1">We Sail</span>
+          <span class="line2">San Blas</span>
+        </div>
+      </div>
+      <p class="footer-tagline">Handpicked catamarans &amp; sailboats<br>in the San Blas Islands, Panama.</p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="/transport">Transport</a>
+        <a href="/blog">Blog</a>
+        <a href="mailto:wesailsanblas@gmail.com">Contact</a>
+      </nav>
+      <div class="footer-contact-info">
+        <a href="mailto:wesailsanblas@gmail.com">wesailsanblas@gmail.com</a>
+        <a href="https://wa.me/50763693628">WhatsApp: +507 6369 3628</a>
+      </div>
+    </div>
+
+    <!-- Right: Contact form -->
+    <div class="footer-right">
+      <h3 class="footer-form-title">Plan your trip</h3>
+      <p class="footer-form-sub">We'll get back to you within 24 hours.</p>
+
+      <!-- Replace YOUR_FORM_ID with real Formspree endpoint -->
+      <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+        <input type="hidden" name="_replyto" value="wesailsanblas@gmail.com">
+        <input type="hidden" name="_subject" value="New enquiry — SWALA catamaran">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="f-name">Name</label>
+            <input type="text" id="f-name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="f-email">Email</label>
+            <input type="email" id="f-email" name="email" placeholder="your@email.com" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="f-phone">Phone / WhatsApp</label>
+            <input type="text" id="f-phone" name="phone" placeholder="+1 555 000 0000">
+          </div>
+          <div class="form-group">
+            <label for="f-dates">Travel dates</label>
+            <input type="text" id="f-dates" name="dates" placeholder="e.g. Dec 5–10 2025">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="f-guests">Number of guests</label>
+          <select id="f-guests" name="guests">
+            <option value="" disabled selected>Select…</option>
+            <option value="2">2 guests</option>
+            <option value="3">3 guests</option>
+            <option value="4">4 guests</option>
+            <option value="5">5 guests</option>
+            <option value="6">6 guests</option>
+            <option value="7">7 guests</option>
+            <option value="8">8 guests</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="f-message">Message</label>
+          <textarea id="f-message" name="message" rows="4" placeholder="Tell us about your trip…"></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">Send Enquiry</button>
+      </form>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2025 We Sail San Blas · San Blas Islands, Panama</span>
+  </div>
+</footer>
+
+
+<!-- ============================================================
+     MODAL
+============================================================ -->
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-label="Detail view">
+  <div class="modal-box" id="modalBox">
+
+    <div class="modal-visual" id="modalVisual">
+      <div class="modal-visual-bg" id="modalVisualBg"></div>
+      <div class="modal-visual-svg" id="modalVisualSvg" aria-hidden="true"></div>
+      <p class="modal-visual-label" id="modalVisualLabel"></p>
+    </div>
+
+    <div class="modal-content">
+      <div>
+        <p class="modal-tag" id="modalTag"></p>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-body" id="modalBody"></p>
+      </div>
+    </div>
+
+    <button class="modal-close" id="modalClose" aria-label="Close detail view">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+
+  </div>
+</div>
+
+
+<!-- ============================================================
+     FLOATING WHATSAPP
+============================================================ -->
+<a href="https://wa.me/50763693628" class="wa-btn" target="_blank" rel="noopener" aria-label="Contact us on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+  </svg>
+</a>
+
+
+<!-- ============================================================
+     SCRIPTS
+============================================================ -->
+<script>
+  /* ── Mobile menu ── */
+  const hamburger    = document.getElementById('hamburger');
+  const mobileMenu   = document.getElementById('mobileMenu');
+  const mobileClose  = document.getElementById('mobileMenuClose');
+
+  hamburger.addEventListener('click', () => {
+    mobileMenu.classList.add('open');
+    hamburger.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+  });
+  mobileClose.addEventListener('click', closeMobileMenu);
+  mobileMenu.addEventListener('click', e => {
+    if (e.target === mobileMenu) closeMobileMenu();
+  });
+  function closeMobileMenu() {
+    mobileMenu.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+
+  /* ── Modal data ── */
+  const CARDS = {
+    interior: {
+      tag: 'Living Spaces',
+      title: 'Cabins &\nInterior',
+      body: '3 private double cabins each with en-suite bathroom, generous storage and natural light. Every cabin opens directly onto the cockpit or salon, blurring the line between inside and open water. Warm teak finishes, reading lights, and ample hanging space.',
+      bg: 'var(--sand)',
+      label: 'Interior · Salon & Cabins',
+      svgIcon: `<svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="rgba(13,31,45,.25)" stroke-width=".8">
+        <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+        <polyline points="9 22 9 12 15 12 15 22"/>
+      </svg>`
+    },
+    crew: {
+      tag: 'Your Team',
+      title: 'Captain &\nPrivate Chef',
+      body: 'Your captain and private chef — experienced, English-speaking, dedicated to your comfort. The captain brings years of San Blas sailing knowledge; the chef turns fresh daily catches and local ingredients into restaurant-quality meals.',
+      bg: 'var(--sand-mid)',
+      label: 'Captain & Private Chef',
+      svgIcon: `<svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="rgba(13,31,45,.25)" stroke-width=".8">
+        <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+        <circle cx="9" cy="7" r="4"/>
+        <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+      </svg>`
+    },
+    food: {
+      tag: 'Onboard Dining',
+      title: 'Gourmet\nMeals Included',
+      body: 'Breakfast, lunch, afternoon snack, and dinner — all included. Lobster, fresh fish, tropical fruits and local flavours prepared daily. Served in the cockpit with the islands as your backdrop. Dietary requirements accommodated with notice.',
+      bg: 'var(--sand)',
+      label: 'Chef-prepared · All meals included',
+      svgIcon: `<svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="rgba(13,31,45,.25)" stroke-width=".8">
+        <path d="M18 8h1a4 4 0 010 8h-1"/>
+        <path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/>
+        <line x1="6" y1="1" x2="6" y2="4"/>
+        <line x1="10" y1="1" x2="10" y2="4"/>
+        <line x1="14" y1="1" x2="14" y2="4"/>
+      </svg>`
+    },
+    activities: {
+      tag: 'Water Sports',
+      title: 'Snorkeling,\nKayaking & More',
+      body: 'Snorkeling, kayaking, stand-up paddleboarding, fishing, hammock lounging. Full water toy kit included with dinghy access to remote beaches. The captain knows every reef worth exploring in Guna Yala.',
+      bg: 'var(--sand-mid)',
+      label: 'Full water activity kit',
+      svgIcon: `<svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="rgba(13,31,45,.25)" stroke-width=".8">
+        <path d="M2 19l4-4 4 4 4-8 4 8"/>
+        <path d="M22 5l-4 14"/>
+        <circle cx="19" cy="5" r="1.5"/>
+      </svg>`
+    },
+    floorplan: {
+      tag: 'Vessel Layout',
+      title: 'Venezia 42\nDeck Plan',
+      body: 'Venezia 42 layout — wide cockpit, spacious salon with panoramic windows, 3 en-suite cabins and 2 bathrooms. Each cabin offers generous storage and direct access to the cockpit or salon. The forward trampoline is perfect for stargazing.',
+      bg: 'var(--sand)',
+      label: 'Venezia 42 · Deck Plan',
+      svgIcon: `<svg viewBox="0 0 280 340" xmlns="http://www.w3.org/2000/svg" style="max-height:260px;opacity:.55">
+        <rect x="28" y="72" width="38" height="256" rx="20" fill="none" stroke="rgba(13,31,45,.4)" stroke-width="1"/>
+        <rect x="214" y="72" width="38" height="256" rx="20" fill="none" stroke="rgba(13,31,45,.4)" stroke-width="1"/>
+        <rect x="28" y="110" width="38" height="58" rx="2" fill="rgba(27,122,110,.08)" stroke="rgba(27,122,110,.3)" stroke-width=".8"/>
+        <rect x="28" y="186" width="38" height="62" rx="2" fill="rgba(27,122,110,.08)" stroke="rgba(27,122,110,.3)" stroke-width=".8"/>
+        <rect x="214" y="110" width="38" height="58" rx="2" fill="rgba(27,122,110,.08)" stroke="rgba(27,122,110,.3)" stroke-width=".8"/>
+        <rect x="214" y="186" width="38" height="62" rx="2" fill="rgba(27,122,110,.08)" stroke="rgba(27,122,110,.3)" stroke-width=".8"/>
+        <rect x="66" y="100" width="148" height="88" rx="3" fill="rgba(27,122,110,.06)" stroke="rgba(27,122,110,.35)" stroke-width=".9" stroke-dasharray="4 2"/>
+        <text x="140" y="147" text-anchor="middle" font-size="7" fill="rgba(27,122,110,.7)" font-family="DM Sans" letter-spacing=".12em">SALON</text>
+        <rect x="80" y="196" width="120" height="72" rx="3" fill="rgba(13,31,45,.04)" stroke="rgba(13,31,45,.25)" stroke-width=".9" stroke-dasharray="4 2"/>
+        <text x="140" y="236" text-anchor="middle" font-size="7" fill="rgba(13,31,45,.45)" font-family="DM Sans" letter-spacing=".12em">COCKPIT</text>
+        <rect x="96" y="278" width="88" height="44" rx="3" fill="rgba(27,122,110,.04)" stroke="rgba(27,122,110,.2)" stroke-width=".8" stroke-dasharray="3 2"/>
+        <text x="140" y="303" text-anchor="middle" font-size="6" fill="rgba(13,31,45,.35)" font-family="DM Sans" letter-spacing=".1em">FLYBRIDGE</text>
+        <path d="M 66 68 Q 88 40 140 30 Q 192 40 214 68 L 214 100 L 66 100 Z" fill="rgba(27,122,110,.04)" stroke="rgba(27,122,110,.25)" stroke-width=".8" stroke-dasharray="3 2"/>
+        <text x="140" y="74" text-anchor="middle" font-size="5.5" fill="rgba(13,31,45,.3)" font-family="DM Sans" letter-spacing=".12em">TRAMPOLINE</text>
+      </svg>`
+    }
+  };
+
+  /* ── DOM refs ── */
+  const backdrop   = document.getElementById('modalBackdrop');
+  const modalBg    = document.getElementById('modalVisualBg');
+  const modalSvg   = document.getElementById('modalVisualSvg');
+  const modalLbl   = document.getElementById('modalVisualLabel');
+  const modalTag   = document.getElementById('modalTag');
+  const modalTitle = document.getElementById('modalTitle');
+  const modalBody  = document.getElementById('modalBody');
+  const modalClose = document.getElementById('modalClose');
+
+  function openModal(id) {
+    const d = CARDS[id];
+    if (!d) return;
+    modalBg.style.background = d.bg;
+    modalSvg.innerHTML       = d.svgIcon;
+    modalLbl.textContent     = d.label;
+    modalTag.textContent     = d.tag;
+    modalTitle.textContent   = d.title;
+    modalBody.textContent    = d.body;
+    backdrop.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    modalClose.focus();
+  }
+
+  function closeModal() {
+    backdrop.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('[data-card]').forEach(card => {
+    card.addEventListener('click', () => openModal(card.dataset.card));
+    card.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(card.dataset.card); }
+    });
+  });
+
+  modalClose.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+  /* ── Tactile feedback ── */
+  document.querySelectorAll('.bento-card').forEach(c => {
+    c.addEventListener('pointerdown',  () => { c.style.transform = 'scale(.982)'; });
+    c.addEventListener('pointerup',    () => { c.style.transform = ''; });
+    c.addEventListener('pointerleave', () => { c.style.transform = ''; });
+  });
+
+  /* ── Scroll reveal (IntersectionObserver) ── */
+  const revEls = document.querySelectorAll('.reveal, [data-animate]');
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.08 });
+  revEls.forEach(el => io.observe(el));
+
+  /* ── Reviews Carousel ── */
+  (function () {
+    const track    = document.getElementById('reviewsTrack');
+    const viewport = document.getElementById('reviewsViewport');
+    const dotsWrap = document.getElementById('reviewsDots');
+    if (!track) return;
+
+    const cards = Array.from(track.children);
+    const total = cards.length;
+
+    function visibleCount() { return window.innerWidth <= 768 ? 1 : 3; }
+    function maxIndex()     { return total - visibleCount(); }
+
+    let current = 0;
+    let timer   = null;
+    let paused  = false;
+
+    function buildDots() {
+      dotsWrap.innerHTML = '';
+      const count = maxIndex() + 1;
+      for (let i = 0; i < count; i++) {
+        const btn = document.createElement('button');
+        btn.className = 'reviews-dot' + (i === current ? ' active' : '');
+        btn.setAttribute('role', 'tab');
+        btn.setAttribute('aria-label', 'Review ' + (i + 1));
+        btn.addEventListener('click', () => goTo(i));
+        dotsWrap.appendChild(btn);
+      }
+    }
+
+    function updateDots() {
+      Array.from(dotsWrap.children).forEach((d, i) =>
+        d.classList.toggle('active', i === current)
+      );
+    }
+
+    function goTo(index) {
+      current = Math.max(0, Math.min(index, maxIndex()));
+      const gap    = parseFloat(getComputedStyle(track).gap) || 20;
+      const offset = current * (cards[0].offsetWidth + gap);
+      track.style.transform = 'translateX(-' + offset + 'px)';
+      updateDots();
+    }
+
+    function next() {
+      goTo(current >= maxIndex() ? 0 : current + 1);
+    }
+
+    function startTimer() {
+      clearInterval(timer);
+      timer = setInterval(() => { if (!paused) next(); }, 4000);
+    }
+
+    viewport.addEventListener('mouseenter', () => { paused = true; });
+    viewport.addEventListener('mouseleave', () => { paused = false; });
+    viewport.addEventListener('touchstart',  () => { paused = true; },  { passive: true });
+    viewport.addEventListener('touchend',    () => { paused = false; }, { passive: true });
+
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        buildDots();
+        goTo(Math.min(current, maxIndex()));
+      }, 150);
+    });
+
+    buildDots();
+    startTimer();
+  })();
+</script>
+
+</body>
+</html>
